@@ -1,0 +1,6 @@
+{
+  "name": "Iris Flower Classification",
+  "description": "An end-to-end Machine Learning portfolio project that classifies Iris flowers into species using flower measurements and compares multiple classifiers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
